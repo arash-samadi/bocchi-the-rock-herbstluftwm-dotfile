@@ -1,9 +1,12 @@
 <img width="368" height="303" alt="rofi" src="https://github.com/user-attachments/assets/027910e8-feed-4db7-8e19-79fef3b379b1" />
 
-# bocchi-the-rock-herbstluftwm-dotfile
-this is my dotfile of herbstluftwm **it may include ai generated code but mostly manualy configed**
+# bocchi-the-rock-herbstluftwm-dotfile OLD RICE
+this is my old dotfile of herbstluftwm **it may include ai generated code but mostly manualy configed**
 
-#### ignore the loud audio i havent configured my mic yet :pray:
+# i recommend you to check the new configured rice at [main branch](https://github.com/arash-samadi/bocchi-the-rock-herbstluftwm-dotfile)
+the new rice is polybarless, has better blue , minimalistic rofi and option to select from meny wallpapers including videos via rofi and better manual configuration
+
+#### ignore the loud audio i didnt configured my mic in this video :pray:
 
 
 https://github.com/user-attachments/assets/08db4dee-9e9d-46e9-aba4-aaa123020c02
@@ -11,7 +14,7 @@ https://github.com/user-attachments/assets/08db4dee-9e9d-46e9-aba4-aaa123020c02
 # Installation
 **you need to have these fonts/programs in order this dotfile works**
 - rofi
-- ft-lab picom **only** (you can install this fork of picom in https://github.com/r0-zero/picom)
+- ft-lab picom **only** (you can install this fork of picom in [this repo](https://github.com/r0-zero/picom)
 - polybar
 - alacritty (or any other prefered teminal just set the font to hack and opacity 0)
 - hack font and its symbols
