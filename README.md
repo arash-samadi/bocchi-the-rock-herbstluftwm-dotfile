@@ -13,8 +13,11 @@ the new rice is polybarless, has better blue , minimalistic rofi and option to s
 https://github.com/user-attachments/assets/08db4dee-9e9d-46e9-aba4-aaa123020c02
 
 # Installation
-**you need to have these fonts/programs in order this dotfile works**
-**make sure to clone the old-rice branch for the old rice**
+**make sure to clone the old-rice branch for the old rice by doing** 
+```bash
+git clone -b old-rice https://github.com/arash-samadi/bocchi-the-rock-herbstluftwm-dotfile
+``` 
+**you need to have these fonts/programs in order this dotfile works** 
 - rofi
 - ft-lab picom **only** (you can install this fork of picom in [this repo](https://github.com/r0-zero/picom)
 - polybar
