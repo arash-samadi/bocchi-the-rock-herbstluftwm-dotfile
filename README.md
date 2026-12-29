@@ -1,10 +1,10 @@
 <img width="368" height="303" alt="rofi" src="https://github.com/user-attachments/assets/027910e8-feed-4db7-8e19-79fef3b379b1" />
 
 # bocchi-the-rock-herbstluftwm-dotfile OLD RICE
-this is my old dotfile of herbstluftwm **it may include ai generated code but mostly manualy configed**
+this is my old dotfile of herbstluftwm **its mostly ai generated code but little bit of manual but not much in old rice**
 
 # i recommend you to check the new configured rice at [main branch](https://github.com/arash-samadi/bocchi-the-rock-herbstluftwm-dotfile)
-the new rice is polybarless, has better blue , minimalistic rofi and option to select from meny wallpapers including videos via rofi and better manual configuration
+the new rice is polybarless, has better blue , minimalistic rofi and option to select from meny wallpapers including videos via rofi , more and better manual configuration
 <img width="1918" height="1079" alt="image" src="https://github.com/user-attachments/assets/cfc03d98-972c-4d18-8aa9-6cbf8d169ceb" />
 
 #### ignore the loud audio i didnt configured my mic in this video :pray:
