@@ -40,12 +40,12 @@ SELECTED=$(
 [ -n "$SELECTED" ] || exit
 
 pkill xwinwrap
-pkill mpv
+pkill -f 'mpv -wid'
 
 case "$SELECTED" in
     *.mp4|*.mkv|*.webm|*.avi|*.MP4)
         feh --bg-fill "$BLACK_IMG"
-        xwinwrap -ov -g 1920x1080+0+0 -- mpv -wid WID --loop --no-audio --hwdec=nvdec --vo=gpu --osc=no --no-input-cursor "$WALL_DIR/$SELECTED" &
+        xwinwrap -ov -fs -- mpv -wid WID --loop --no-audio --hwdec=auto --vo=gpu --osc=no --no-input-cursor "$WALL_DIR/$SELECTED" &
         ;;
     *)
         feh --bg-fill "$WALL_DIR/$SELECTED"
