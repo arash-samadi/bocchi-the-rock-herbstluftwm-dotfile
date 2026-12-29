@@ -6,7 +6,7 @@ this is my old dotfile of herbstluftwm **its mostly ai generated code but little
 # i recommend you to check the new configured rice at [main branch](https://github.com/arash-samadi/bocchi-the-rock-herbstluftwm-dotfile)
 the new rice is polybarless, has better blue , minimalistic rofi and option to select from meny wallpapers including videos via rofi , more and better manual configuration
 <img width="1918" height="1079" alt="image" src="https://github.com/user-attachments/assets/cfc03d98-972c-4d18-8aa9-6cbf8d169ceb" />
-
+## video of old rice
 #### ignore the loud audio i didnt configured my mic in this video :pray:
 
 
@@ -14,6 +14,7 @@ https://github.com/user-attachments/assets/08db4dee-9e9d-46e9-aba4-aaa123020c02
 
 # Installation
 **you need to have these fonts/programs in order this dotfile works**
+**make sure to clone the old-rice branch for the old rice**
 - rofi
 - ft-lab picom **only** (you can install this fork of picom in [this repo](https://github.com/r0-zero/picom)
 - polybar
@@ -27,3 +28,4 @@ if you want to use anyother terminal thats not alacritty you should make a confi
 * <kbd>Super</kbd> + <kbd>Enter</kbd> — Open terminal (`alacritty`)
 * <kbd>Super</kbd> + <kbd>f</kbd> — Toggle floating mode
 * <kbd>Super</kbd> + <kbd>Tab</kbd> — Cycle frame / grid layouts
+"new rice is easier to use for everyday, just saying"
