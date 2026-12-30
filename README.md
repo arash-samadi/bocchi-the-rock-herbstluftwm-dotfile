@@ -27,17 +27,23 @@ including
 <img width="640" height="360" alt="wallpaper1" src="https://github.com/user-attachments/assets/7bce0966-0104-410e-9c70-d02ad793832d" />
 
 # Installation
-**you need to have these fonts/programs in order this dotfile works**
+**you need to have these tools in order for this dotfile works**
+- herbstluftwm
 - rofi
 - ft-lab picom **only** in [this repo](https://github.com/r0-zero/picom)
 - alacritty (or any other preferred terminal just set the font to hack and opacity 0)
-- basic knowledge of mkdir and moving files
+- feh
+- ImageMagick
+- ffmpegthumbnailer
+- mpv
+- xwinwrap
+- Hack
 
 1. clone this repo:
 ```bash
    git clone https://github.com/arash-samadi/bocchi-the-rock-herbstluftwm-dotfile
    ```
-2. copy folders in this repos .config into your .config folder
+2. copy the directorys in this repos config directory into your .config directory
 3. mkdir a directory named "wallpaper" in your home and put your wallpapers in there or use mine if you like to
 
 # keybinds 
