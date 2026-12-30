@@ -6,7 +6,7 @@ including
 - less ai generated code (mostly manually configured with some ai help)
 - easier wallpaper changing
 - better looking blur and no round curve
-- more fetures
+- more features
 # screenshots of the rice
 ### static wallpapers
 
@@ -18,20 +18,37 @@ including
 
 <img width="1919" height="1079" alt="2026-12-30_22-44" src="https://github.com/user-attachments/assets/719bb192-c0a3-4fb1-b4a3-94ff55e97b90" />
 
-### live  wallpaers
+### live  wallpapers
+
+<img width="800" height="450" alt="wallpaper3" src="https://github.com/user-attachments/assets/f91e86f4-c4dc-4645-8964-b9ef7348fd95" />
+
+<img width="560" height="315" alt="wallpaper2" src="https://github.com/user-attachments/assets/264e70f7-4566-4230-81c3-a7dd15e012bf" />
+
+<img width="640" height="360" alt="wallpaper1" src="https://github.com/user-attachments/assets/7bce0966-0104-410e-9c70-d02ad793832d" />
 
 # Installation
 **you need to have these fonts/programs in order this dotfile works**
 - rofi
-- ft-lab picom **only** (you can install this fork of picom in https://github.com/r0-zero/picom)
-- polybar
-- alacritty (or any other prefered teminal just set the font to hack and opacity 0)
-- hack font and its symbols
+- ft-lab picom **only** in [this repo](https://github.com/r0-zero/picom)
+- alacritty (or any other preferred terminal just set the font to hack and opacity 0)
+- basic knowledge of mkdir and moving files
 
-the installation is very simple you just put background.png in your home directory and copy paste the configs directrory in the .config folder
-if you want to use anyother terminal thats not alacritty you should make a config that has opacity = 0 and uses hack font and also change **$terminal** in the autostart (aka config of herbstluftwm)
+1. clone this repo:  ```bash
+   git clone https://github.com/arash-samadi/bocchi-the-rock-herbstluftwm-dotfile
+   ```
+2. copy folders in this repos .config into your .config folder
+3. mkdir a directory named "wallpaper" in your home and put your wallpapers in there or use mine if you like to
+
 # keybinds 
 * <kbd>Super</kbd> + <kbd>Space</kbd> — Open app launcher (`rofi`)
 * <kbd>Super</kbd> + <kbd>Enter</kbd> — Open terminal (`alacritty`)
+* <kbd>Super</kbd> + <kbd>q</kbd> — quit app
 * <kbd>Super</kbd> + <kbd>f</kbd> — Toggle floating mode
 * <kbd>Super</kbd> + <kbd>Tab</kbd> — Cycle frame / grid layouts
+* <kbd>Super</kbd> + <kbd>r</kbd> — reload herbstluftwm
+* <kbd>Control</kbd> + <kbd>Shift</kbd> + <kbd>esc</kbd> — opens "task manager" (rofi with all apps you have open to switch)
+* <kbd>Super</kbd> + <kbd>w</kbd> — Open wallpaper picker
+* <kbd>Super</kbd> + <kbd>←</kbd> / <kbd>→</kbd> — Switch tag
+* <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>←</kbd> / <kbd>→</kbd> — Move window to another tag
+* <kbd>Super</kbd> + <kbd>Left click</kbd> — Move window
+* <kbd>Super</kbd> + <kbd>Right click</kbd> — Resize window
