@@ -33,11 +33,12 @@ including
 - alacritty (or any other preferred terminal just set the font to hack and opacity 0)
 - basic knowledge of mkdir and moving files
 
-1. clone this repo:  ```bash
+1. clone this repo:
+```bash
    git clone https://github.com/arash-samadi/bocchi-the-rock-herbstluftwm-dotfile
    ```
-2. copy folders in this repos .config into your .config folder
-3. mkdir a directory named "wallpaper" in your home and put your wallpapers in there or use mine if you like to
+3. copy folders in this repos .config into your .config folder
+4. mkdir a directory named "wallpaper" in your home and put your wallpapers in there or use mine if you like to
 
 # keybinds 
 * <kbd>Super</kbd> + <kbd>Space</kbd> — Open app launcher (`rofi`)
