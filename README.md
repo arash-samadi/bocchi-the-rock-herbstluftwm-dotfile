@@ -37,8 +37,8 @@ including
 ```bash
    git clone https://github.com/arash-samadi/bocchi-the-rock-herbstluftwm-dotfile
    ```
-3. copy folders in this repos .config into your .config folder
-4. mkdir a directory named "wallpaper" in your home and put your wallpapers in there or use mine if you like to
+2. copy folders in this repos .config into your .config folder
+3. mkdir a directory named "wallpaper" in your home and put your wallpapers in there or use mine if you like to
 
 # keybinds 
 * <kbd>Super</kbd> + <kbd>Space</kbd> — Open app launcher (`rofi`)
