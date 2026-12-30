@@ -1,12 +1,24 @@
 <img width="368" height="303" alt="rofi" src="https://github.com/user-attachments/assets/027910e8-feed-4db7-8e19-79fef3b379b1" />
 
 # bocchi-the-rock-herbstluftwm-dotfile
-this is my dotfile of herbstluftwm **it may include ai generated code but mostly manualy configed**
+this is the **new** bocchi the rock herbstluftwm dotfile
+including 
+- less ai generated code (mostly manually configured with some ai help)
+- easier wallpaper changing
+- better looking blur and no round curve
+- more fetures
+# screenshots of the rice
+### static wallpapers
 
-#### ignore the loud audio i havent configured my mic yet :pray:
+<img width="1919" height="1079" alt="2026-12-30_22-39" src="https://github.com/user-attachments/assets/077fc458-3063-4265-9917-3f8252b4c636" />
 
+<img width="1919" height="1079" alt="2026-12-30_22-41" src="https://github.com/user-attachments/assets/b022e594-986f-4467-9ec6-b5ff9ca03bb3" />
 
-https://github.com/user-attachments/assets/08db4dee-9e9d-46e9-aba4-aaa123020c02
+<img width="1919" height="1079" alt="2026-12-30_22-42" src="https://github.com/user-attachments/assets/421eb8f8-c5dd-445a-a84e-cf3787274024" />
+
+<img width="1919" height="1079" alt="2026-12-30_22-44" src="https://github.com/user-attachments/assets/719bb192-c0a3-4fb1-b4a3-94ff55e97b90" />
+
+### live  wallpaers
 
 # Installation
 **you need to have these fonts/programs in order this dotfile works**
