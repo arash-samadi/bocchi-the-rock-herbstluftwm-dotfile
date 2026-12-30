@@ -37,7 +37,6 @@ herbstclient keybind $mod-r reload
 herbstclient keybind $mod-f floating toggle
 herbstclient keybind $mod-space  spawn rofi -show drun
 herbstclient keybind $mod-Tab cycle_layout +1
-herbstclient keybind Print spawn flameshot gui
 herbstclient keybind $mod-Left  use_index -1 --skip-visible
 herbstclient keybind $mod-Right use_index +1 --skip-visible
 herbstclient keybind $mod-Shift-Left  move_index -1 --skip-visible
