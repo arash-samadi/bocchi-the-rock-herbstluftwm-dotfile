@@ -1,4 +1,5 @@
 #!/bin/sh
+export PATH="$HOME/.local/bin:$PATH"
 herbstclient add 1
 herbstclient add 2
 terminal=alacritty #replace with your own terminal if needed
